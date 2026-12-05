@@ -1,0 +1,72 @@
+<div class="container" onswipe="handleSwipe">
+  <div class="header-row">
+    <div class="back-btn" onclick="goHome">
+      <image class="icon-back" src="../../common/icons/caret-left.png"></image>
+    </div>
+    <div class="header-center" style="flex-direction: {{ rowDir }};">
+      <image class="icon-sm" src="../../common/icons/gear-six.png"></image>
+      <text class="header-title">{{ title }}</text>
+    </div>
+    <div class="spacer"></div>
+  </div>
+
+  <list class="settings-list">
+    <list-item class="setting-item" onclick="refreshGps">
+      <div class="setting-card" style="align-items: {{ alignItems }};">
+        <text class="setting-label" style="text-align: {{ textAlign }};">{{ gpsLabel }}</text>
+        <text class="setting-value" style="text-align: {{ textAlign }};">{{ gpsStatus }}</text>
+      </div>
+    </list-item>
+
+    <list-item class="setting-item" onclick="openCityPicker">
+      <div class="setting-card" style="align-items: {{ alignItems }};">
+        <text class="setting-label" style="text-align: {{ textAlign }};">{{ cityLabel }}</text>
+        <text class="setting-value" style="text-align: {{ textAlign }};">{{ cityValue }}</text>
+      </div>
+    </list-item>
+
+    <list-item class="setting-item" onclick="cycleMethod">
+      <div class="setting-card" style="align-items: {{ alignItems }};">
+        <text class="setting-label" style="text-align: {{ textAlign }};">{{ methodLabel }}</text>
+        <text class="setting-value" style="text-align: {{ textAlign }};">{{ methodValue }}</text>
+      </div>
+    </list-item>
+
+    <list-item class="setting-item" onclick="toggleMadhab">
+      <div class="setting-card" style="align-items: {{ alignItems }};">
+        <text class="setting-label" style="text-align: {{ textAlign }};">{{ madhabLabel }}</text>
+        <text class="setting-value" style="text-align: {{ textAlign }};">{{ madhabValue }}</text>
+      </div>
+    </list-item>
+
+    <list-item class="setting-item" onclick="openHijriAdjust">
+      <div class="setting-card" style="align-items: {{ alignItems }};">
+        <text class="setting-label" style="text-align: {{ textAlign }};">{{ hijriLabel }}</text>
+        <text class="setting-value" style="text-align: {{ textAlign }};">{{ hijriValue }}</text>
+      </div>
+    </list-item>
+
+    <list-item class="setting-item" onclick="toggleTimeFormat">
+      <div class="setting-card" style="align-items: {{ alignItems }};">
+        <text class="setting-label" style="text-align: {{ textAlign }};">{{ formatLabel }}</text>
+        <text class="setting-value" style="text-align: {{ textAlign }};">{{ formatValue }}</text>
+      </div>
+    </list-item>
+
+    <list-item class="setting-item" onclick="toggleLocale">
+      <div class="setting-card" style="align-items: {{ alignItems }};">
+        <text class="setting-label" style="text-align: {{ textAlign }};">{{ languageLabel }}</text>
+        <text class="setting-value" style="text-align: {{ textAlign }};">{{ languageValue }}</text>
+      </div>
+    </list-item>
+
+    <list-item class="setting-item" onclick="toggleVibration">
+      <div class="setting-card" style="align-items: {{ alignItems }};">
+        <text class="setting-label" style="text-align: {{ textAlign }};">{{ vibrationLabel }}</text>
+        <text class="setting-value" style="text-align: {{ textAlign }};">{{ vibrationValue }}</text>
+      </div>
+    </list-item>
+
+    <list-item class="list-spacer"></list-item>
+  </list>
+</div>

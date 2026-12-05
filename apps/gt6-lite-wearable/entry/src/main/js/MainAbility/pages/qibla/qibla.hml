@@ -1,0 +1,24 @@
+<div class="container" onswipe="handleSwipe">
+  <div class="header-row">
+    <div class="back-btn" onclick="goHome">
+      <image class="icon-back" src="../../common/icons/caret-left.png"></image>
+    </div>
+    <text class="header-title">{{ title }}</text>
+    <div class="spacer"></div>
+  </div>
+
+  <stack class="compass-stack">
+    <canvas ref="compassCanvas" class="compass-canvas"></canvas>
+
+    <div class="center-readout">
+      <text class="deg-text">{{ degText }}</text>
+      <text class="city-sub">{{ cityName }}</text>
+    </div>
+
+    <div class="kaaba-wrap" style="left: {{ kaabaLeft }}px; top: {{ kaabaTop }}px; border-color: {{ statusColor }};">
+      <image class="kaaba-img" src="../../common/icons/kaaba.png"></image>
+    </div>
+  </stack>
+
+  <text class="status-text" style="color: {{ statusColor }};">{{ statusText }}</text>
+</div>

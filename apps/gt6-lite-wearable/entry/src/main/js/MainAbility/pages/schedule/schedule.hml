@@ -1,0 +1,29 @@
+<div class="container" onswipe="handleSwipe">
+  <div class="header-row">
+    <div class="back-btn" onclick="goHome">
+      <image class="icon-back" src="../../common/icons/caret-left.png"></image>
+    </div>
+    <text class="header-title">{{ title }}</text>
+    <div class="spacer"></div>
+  </div>
+
+  <list class="prayer-list">
+    <list-item for="{{ rows }}" class="row-item" onclick="openPrayer($item.prayer)">
+      <div class="row-card" style="border-color: {{ $item.borderColor }}; flex-direction: {{ rowDir }};">
+        <div class="row-left" style="flex-direction: {{ rowDir }};">
+          <image class="icon-sm" src="{{ $item.icon }}"></image>
+          <div class="row-text-col" style="align-items: {{ alignItems }};">
+            <text class="prayer-label" style="color: {{ $item.labelColor }}; text-align: {{ textAlign }};">{{ $item.label }}</text>
+            <text if="{{ $item.subBadge }}" class="window-badge" style="text-align: {{ textAlign }};">{{ $item.subBadge }}</text>
+          </div>
+        </div>
+        <div class="row-right" style="flex-direction: {{ rowDir }};">
+          <text if="{{ $item.timerBadge }}" class="timer-badge">{{ $item.timerBadge }}</text>
+          <image if="{{ $item.isFard }}" class="icon-xs" src="{{ $item.bellIcon }}"></image>
+          <text class="prayer-time" style="color: {{ $item.timeColor }};">{{ $item.timeText }}</text>
+        </div>
+      </div>
+    </list-item>
+    <list-item class="list-spacer"></list-item>
+  </list>
+</div>

@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Salaty (صلاتي)</title>
+  <meta name="description" content="Official Privacy Policy for Salaty (com.adelpro.salaty.watch) on Huawei Watch / HarmonyOS.">
+  <link rel="icon" type="image/png" href="./assets/icon-512.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="./index.html">
+        <img src="./assets/icon-512.png" alt="Salaty icon">
+        <span data-lang="en">Salaty</span>
+        <span data-lang="ar">صلاتي</span>
+      </a>
+      <nav class="nav-links" aria-label="Privacy navigation">
+        <a href="./index.html">
+          <span data-lang="en">Home</span>
+          <span data-lang="ar">الرئيسية</span>
+        </a>
+        <a class="active" href="./privacy.html">
+          <span data-lang="en">Privacy Policy</span>
+          <span data-lang="ar">سياسة الخصوصية</span>
+        </a>
+        <a href="https://github.com/adelpro/salaty" target="_blank" rel="noopener">GitHub</a>
+        <button id="langToggle" class="lang-btn" type="button">العربية</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="doc-article block-en" data-lang="en">
+      <h1>Privacy Policy — Salaty</h1>
+      <div class="doc-meta">
+        <span><strong>App Name:</strong> Salaty (صلاتي)</span>
+        <span><strong>Package:</strong> <code>com.adelpro.salaty.watch</code></span>
+        <span><strong>Effective Date:</strong> December 5, 2026</span>
+        <span><strong>Developer:</strong> Adelpro (<a href="mailto:adelpro@gmail.com">adelpro@gmail.com</a>)</span>
+      </div>
+
+      <h2>1. Summary (100% Offline, Zero Data Collection)</h2>
+      <p>
+        <strong>Salaty</strong> operates entirely offline on your Huawei Watch. The application requests <strong>no network or internet permissions</strong>, contains <strong>no advertisements</strong>, includes <strong>no third-party analytics or tracking SDKs</strong>, and never transmits, sells, or shares any personal or location information with the developer or any third party.
+      </p>
+
+      <h2>2. Permissions &amp; Device Capabilities Used</h2>
+      <ul>
+        <li>
+          <strong>Location (<code>ohos.permission.LOCATION</code> — Optional):</strong>
+          Accessed only when you manually tap <em>Refresh GPS</em> in Settings so the watch can compute local prayer times, automatically select the regional calculation method, and calculate Qibla bearing. Your coordinates are saved strictly locally in on-watch storage (<code>@system.storage</code>) and never leave your device. You may instead select one of the 36 built-in offline cities without granting location permission.
+        </li>
+        <li>
+          <strong>Vibration (<code>ohos.permission.VIBRATE</code> — Optional):</strong>
+          Used solely for local haptic alerts on Tasbih/Tawaf milestones (<code>7 / 33 / 99</code>), Qibla alignment (<code>±5°</code>), and foreground prayer/post-Salat timers. Vibration can be disabled at any time in Settings.
+        </li>
+        <li>
+          <strong>Compass Sensor (<code>@system.sensor.subscribeCompass</code>):</strong>
+          Reads the magnetometer/heading strictly in memory while the Qibla screen is active (<code>onShow</code>) to rotate the watch dial, and unsubscribes immediately when leaving the screen. Sensor readings are never saved or transmitted.
+        </li>
+        <li>
+          <strong>Local Storage (<code>@system.storage</code>):</strong>
+          Stores user preferences on the watch (selected city or last manual GPS coordinates, calculation method, Asr madhab, Hijri adjustment offset, Tasbih counter state, 12h/24h format, language, vibration toggle, and per-Salat timer settings).
+        </li>
+      </ul>
+
+      <h2>3. Data Retention &amp; Deletion</h2>
+      <p>
+        Because all preferences live exclusively inside local watch storage, uninstalling Salaty permanently deletes all stored app data from your device. No account registration is used and no server-side records exist.
+      </p>
+
+      <h2>4. Children's Privacy</h2>
+      <p>
+        Salaty does not collect personal information from anyone, including children under 13 or 16.
+      </p>
+
+      <h2>5. Contact</h2>
+      <p>
+        If you have questions about this Privacy Policy or Salaty, contact <a href="mailto:adelpro@gmail.com">adelpro@gmail.com</a> or open an issue at <a href="https://github.com/adelpro/salaty" target="_blank" rel="noopener">github.com/adelpro/salaty</a>.
+      </p>
+    </article>
+
+    <article class="doc-article block-ar" data-lang="ar">
+      <h1>سياسة الخصوصية — تطبيق صلاتي (Salaty)</h1>
+      <div class="doc-meta">
+        <span><strong>اسم التطبيق:</strong> صلاتي (Salaty)</span>
+        <span><strong>المعرف:</strong> <code>com.adelpro.salaty.watch</code></span>
+        <span><strong>تاريخ السريان:</strong> 5 ديسمبر 2026</span>
+        <span><strong>المطور:</strong> Adelpro (<a href="mailto:adelpro@gmail.com">adelpro@gmail.com</a>)</span>
+      </div>
+
+      <h2>1. ملخص السياسة (يعمل بدون إنترنت بالكامل)</h2>
+      <p>
+        يعمل تطبيق <strong>صلاتي</strong> بالكامل دون اتصال بالإنترنت على ساعة هواوي الخاصة بك. لا يطلب التطبيق <strong>أي إذن للشبكة أو الإنترنت</strong>، ولا يحتوي على <strong>إعلانات</strong> أو <strong>أدوات تتبع وتحليل</strong>، ولا يجمع أو يرسل أو يشارك أي بيانات شخصية أو موقع جغرافي مع المطور أو أي طرف ثالث.
+      </p>
+
+      <h2>2. الأذونات ومستشعرات الجهاز المستخدمة</h2>
+      <ul>
+        <li>
+          <strong>الموقع الجغرافي (<code>ohos.permission.LOCATION</code> — اختياري):</strong>
+          يُستخدم فقط عند الضغط يدوياً على زر <em>تحديث GPS</em> في الإعدادات لحساب مواقيت الصلاة المحلية واختيار طريقة الحساب الإقليمية واتجاه القبلة. تُحفظ الإحداثيات محلياً فقط داخل ذاكرة الساعة (<code>@system.storage</code>) ولا تغادر الجهاز أبداً. يمكنك أيضاً اختيار إحدى الـ 36 مدينة المدمجة دون منح إذن الموقع.
+        </li>
+        <li>
+          <strong>الاهتزاز (<code>ohos.permission.VIBRATE</code> — اختياري):</strong>
+          يُستخدم لتنبيهات اللمس عند إتمام أهداف التسبيح والطواف (<code>7 / 33 / 99</code>)، ومحاذاة القبلة (<code>±5°</code>)، ومؤقتات الصلاة. يمكن إيقافه في أي وقت من الإعدادات.
+        </li>
+        <li>
+          <strong>مستشعر البوصلة (<code>@system.sensor.subscribeCompass</code>):</strong>
+          يقرأ اتجاه الساعة في الذاكرة المؤقتة فقط أثناء فتح شاشة القبلة لتدوير القرص، ويتوقف فور مغادرة الشاشة دون تخزين أي بيانات.
+        </li>
+        <li>
+          <strong>التخزين المحلي (<code>@system.storage</code>):</strong>
+          يحفظ تفضيلات المستخدم محلياً على الساعة (المدينة المختارة، طريقة الحساب، مذهب العصر، تعديل الهجري، عدّاد التسبيح، تنسيق الوقت، اللغة، وإعدادات كل صلاة).
+        </li>
+      </ul>
+
+      <h2>3. الاحتفاظ بالبيانات وحذفها</h2>
+      <p>
+        تُحفظ جميع الإعدادات محلياً على الساعة فقط، وبمجرد إلغاء تثبيت التطبيق يتم حذف جميع البيانات المخزنة نهائياً من جهازك. لا يتطلب التطبيق إنشاء حساب ولا توجد أي خوادم خارجية.
+      </p>
+
+      <h2>4. التواصل</h2>
+      <p>
+        لأي استفسارات حول سياسة الخصوصية، يمكنكم التواصل عبر البريد <a href="mailto:adelpro@gmail.com">adelpro@gmail.com</a> أو عبر <a href="https://github.com/adelpro/salaty" target="_blank" rel="noopener">github.com/adelpro/salaty</a>.
+      </p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Salaty (صلاتي)</strong> — <code>com.adelpro.salaty.watch</code> • Adelpro
+      </div>
+      <div class="footer-links">
+        <a href="./index.html">Back to Showcase</a>
+        <a href="https://github.com/adelpro/salaty" target="_blank" rel="noopener">GitHub Repository</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('langToggle');
+      function applyLang(lang) {
+        var isAr = lang === 'ar';
+        document.documentElement.lang = isAr ? 'ar' : 'en';
+        document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+        btn.textContent = isAr ? 'English' : 'العربية';
+      }
+      btn.addEventListener('click', function () {
+        applyLang(document.documentElement.dir === 'rtl' ? 'en' : 'ar');
+      });
+    })();
+  </script>
+</body>
+</html>

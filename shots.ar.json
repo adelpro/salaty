@@ -1,0 +1,41 @@
+{
+  "app": "Salaty",
+  "template": "noor",
+  "out": "./store-assets/capture-flow",
+  "languages": ["ar-SA"],
+  "sizes": ["watch-ultra-3"],
+  "slides": [
+    {
+      "templateSlide": 0,
+      "headline": "مواقيت الصلاة *بدون إنترنت*",
+      "subtitle": "مصمم خصيصاً لساعات هواوي.",
+      "captures": {
+        "watch": "store-assets/screenshots/01-home.png"
+      }
+    },
+    {
+      "templateSlide": 1,
+      "headline": "بوصلة *القبلة* الحية",
+      "subtitle": "اتجاه الكعبة بدقة مع تنبيه الاهتزاز.",
+      "captures": {
+        "watch": "store-assets/screenshots/02-qibla.png"
+      }
+    },
+    {
+      "templateSlide": 4,
+      "headline": "مسبحة *وعدّاد طواف*",
+      "subtitle": "أذكار متبدلة مع أهداف 7 / 33 / 99.",
+      "captures": {
+        "watch": "store-assets/screenshots/05-tasbih.png"
+      }
+    },
+    {
+      "templateSlide": 3,
+      "headline": "الجدول *اليومي*",
+      "subtitle": "تمييز الجمعة ومؤقت بعد كل صلاة.",
+      "captures": {
+        "watch": "store-assets/screenshots/03-schedule-ar.png"
+      }
+    }
+  ]
+}

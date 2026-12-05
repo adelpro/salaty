@@ -1,0 +1,16 @@
+{
+  "app": "Salaty",
+  "template": "noor",
+  "structure": "stores",
+  "files": [
+    {
+      "path": "Google Play/ar/Feature graphic.png",
+      "width": 1024,
+      "height": 500,
+      "family": "play-feature",
+      "lang": "ar-SA",
+      "slide": 1
+    }
+  ],
+  "warnings": []
+}

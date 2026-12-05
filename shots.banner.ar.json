@@ -1,0 +1,17 @@
+{
+  "app": "Salaty",
+  "template": "noor",
+  "out": "./store-assets/capture-flow",
+  "languages": ["ar-SA"],
+  "sizes": ["play-feature"],
+  "slides": [
+    {
+      "templateSlide": 0,
+      "headline": "صلاتي — *بدون إنترنت*",
+      "subtitle": "مواقيت الصلاة، بوصلة القبلة والتسبيح.",
+      "captures": {
+        "play-feature": "store-assets/screenshots/01-home.png"
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+<div class="container" onswipe="handleSwipe">
+  <div class="header-row">
+    <div class="back-btn" onclick="goBack">
+      <image class="icon-back" src="../../common/icons/caret-left.png"></image>
+    </div>
+    <text class="header-title">{{ title }}</text>
+    <div class="spacer"></div>
+  </div>
+
+  <list class="city-list">
+    <list-item for="{{ cities }}" class="city-item" onclick="selectCity($item.id)">
+      <div class="city-card" style="border-color: {{ $item.borderColor }}; flex-direction: {{ rowDir }};">
+        <text class="city-name" style="color: {{ $item.textColor }}; text-align: {{ textAlign }};">{{ $item.label }}</text>
+        <text class="city-code">{{ $item.countryCode }}</text>
+      </div>
+    </list-item>
+    <list-item class="list-spacer"></list-item>
+  </list>
+</div>

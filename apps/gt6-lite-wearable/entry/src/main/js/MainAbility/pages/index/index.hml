@@ -1,0 +1,39 @@
+<div class="container" onswipe="handleSwipe">
+  <div class="top-group">
+    <div class="top-pill" style="flex-direction: {{ rowDir }};" onclick="goQibla">
+      <image class="icon-xs" src="../../common/icons/kaaba.png"></image>
+      <text class="top-text">{{ cityName }}</text>
+      <text class="top-sep">·</text>
+      <text class="top-deg">{{ qiblaText }}</text>
+    </div>
+    <text class="hijri-text" onclick="goHijriAdjust">{{ hijriText }}</text>
+  </div>
+
+  <div class="center-block">
+    <text class="subtitle">{{ nextPrayerSubtitle }}</text>
+    <div class="prayer-title-row" style="flex-direction: {{ rowDir }};">
+      <image class="icon-lg" src="{{ prayerIcon }}"></image>
+      <text class="prayer-name">{{ prayerName }}</text>
+    </div>
+    <text class="prayer-time">{{ prayerTime }}</text>
+    <div class="countdown-pill">
+      <text class="countdown-text">{{ countdown }}</text>
+    </div>
+    <div if="{{ hasAfterTimer }}" class="after-timer-pill" style="flex-direction: {{ rowDir }};">
+      <image class="icon-xs" src="../../common/icons/timer.png"></image>
+      <text class="after-timer-text">{{ afterTimerText }}</text>
+    </div>
+  </div>
+
+  <div class="nav-row">
+    <div class="nav-circle" onclick="goSchedule">
+      <image class="nav-icon" src="../../common/icons/clock.png"></image>
+    </div>
+    <div class="nav-circle" onclick="goTasbih">
+      <image class="nav-icon" src="../../common/icons/tasbih.png"></image>
+    </div>
+    <div class="nav-circle" onclick="goSettings">
+      <image class="nav-icon" src="../../common/icons/gear-six.png"></image>
+    </div>
+  </div>
+</div>

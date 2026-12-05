@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES2015",
+    "module": "ES2015",
+    "moduleResolution": "node",
+    "outDir": "packages/core/dist",
+    "rootDir": "packages/core/src",
+    "declaration": true,
+    "strict": true,
+    "removeComments": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["packages/core/src/**/*.ts"]
+}

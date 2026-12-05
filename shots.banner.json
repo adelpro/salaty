@@ -1,0 +1,17 @@
+{
+  "app": "Salaty",
+  "template": "noor",
+  "out": "./store-assets/capture-flow",
+  "languages": ["en-US"],
+  "sizes": ["play-feature"],
+  "slides": [
+    {
+      "templateSlide": 0,
+      "headline": "Salaty — *Offline* Watch",
+      "subtitle": "Prayer times, Qibla compass & Tasbih.",
+      "captures": {
+        "play-feature": "store-assets/screenshots/01-home.png"
+      }
+    }
+  ]
+}

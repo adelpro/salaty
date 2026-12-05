@@ -1,0 +1,155 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  width: 466px;
+  height: 466px;
+  padding: 28px 32px 28px 32px;
+  background-color: #000000;
+}
+
+.top-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.top-pill {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 6px 16px;
+  border-radius: 20px;
+  background-color: #14181a;
+}
+
+.top-text {
+  font-size: 18px;
+  color: #e5e7eb;
+}
+
+.top-sep {
+  font-size: 18px;
+  color: #6b7280;
+  margin-left: 6px;
+  margin-right: 6px;
+}
+
+.top-deg {
+  font-size: 18px;
+  color: #34d3c3;
+}
+
+.hijri-text {
+  font-size: 16px;
+  color: #9ca3af;
+  margin-top: 6px;
+  text-align: center;
+}
+
+.icon-xs {
+  width: 20px;
+  height: 20px;
+  margin-left: 5px;
+  margin-right: 5px;
+}
+
+.icon-lg {
+  width: 34px;
+  height: 34px;
+  margin-left: 8px;
+  margin-right: 8px;
+}
+
+.center-block {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 380px;
+}
+
+.subtitle {
+  font-size: 17px;
+  color: #9ca3af;
+  text-align: center;
+  margin-bottom: 2px;
+}
+
+.prayer-title-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 2px;
+}
+
+.prayer-name {
+  font-size: 36px;
+  color: #ffffff;
+  text-align: center;
+}
+
+.prayer-time {
+  font-size: 48px;
+  color: #34d3c3;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.countdown-pill {
+  padding: 7px 20px;
+  border-radius: 24px;
+  background-color: #14181a;
+  border-width: 1px;
+  border-color: #34d3c3;
+}
+
+.countdown-text {
+  font-size: 23px;
+  color: #ffffff;
+  text-align: center;
+}
+
+.after-timer-pill {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 5px 14px;
+  margin-top: 6px;
+  border-radius: 16px;
+  background-color: #0b2422;
+  border-width: 1px;
+  border-color: #34d3c3;
+}
+
+.after-timer-text {
+  font-size: 16px;
+  color: #34d3c3;
+  text-align: center;
+}
+
+.nav-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  width: 240px;
+}
+
+.nav-circle {
+  width: 54px;
+  height: 54px;
+  margin-left: 10px;
+  margin-right: 10px;
+  border-radius: 27px;
+  background-color: #14181a;
+  justify-content: center;
+  align-items: center;
+}
+
+.nav-icon {
+  width: 26px;
+  height: 26px;
+}

@@ -1,0 +1,73 @@
+{
+  "app": {
+    "bundleName": "com.adelpro.salaty.watch",
+    "vendor": "adelpro",
+    "version": {
+      "code": 1000000,
+      "name": "1.0.0"
+    }
+  },
+  "deviceConfig": {},
+  "module": {
+    "deviceType": [
+      "liteWearable",
+      "wearable"
+    ],
+    "distro": {
+      "deliveryWithInstall": true,
+      "moduleName": "entry",
+      "moduleType": "entry"
+    },
+    "abilities": [
+      {
+        "skills": [
+          {
+            "entities": [
+              "entity.system.home"
+            ],
+            "actions": [
+              "action.system.home"
+            ]
+          }
+        ],
+        "name": ".MainAbility",
+        "icon": "$media:icon",
+        "label": "$string:entry_MainAbility",
+        "description": "$string:mainability_description",
+        "type": "page",
+        "srcLanguage": "js",
+        "srcPath": "MainAbility",
+        "visible": true
+      }
+    ],
+    "js": [
+      {
+        "pages": [
+          "pages/index/index",
+          "pages/schedule/schedule",
+          "pages/prayer-detail/prayer-detail",
+          "pages/qibla/qibla",
+          "pages/tasbih/tasbih",
+          "pages/settings/settings",
+          "pages/city-picker/city-picker",
+          "pages/hijri-adjust/hijri-adjust"
+        ],
+        "name": ".MainAbility",
+        "window": {
+          "designWidth": 466,
+          "autoDesignWidth": false
+        }
+      }
+    ],
+    "reqPermissions": [
+      {
+        "name": "ohos.permission.LOCATION",
+        "reason": "Compute prayer times and Qibla bearing for your current location"
+      },
+      {
+        "name": "ohos.permission.VIBRATE",
+        "reason": "Provide tactile alerts for prayer times and Tasbih milestones"
+      }
+    ]
+  }
+}

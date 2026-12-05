@@ -1,0 +1,96 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  width: 466px;
+  height: 466px;
+  padding: 26px 36px 26px 36px;
+  background-color: #000000;
+}
+
+.header-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 300px;
+  height: 44px;
+}
+
+.back-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 22px;
+  background-color: #14181a;
+  justify-content: center;
+  align-items: center;
+}
+
+.icon-back {
+  width: 24px;
+  height: 24px;
+}
+
+.header-title {
+  font-size: 24px;
+  color: #ffffff;
+}
+
+.spacer {
+  width: 44px;
+}
+
+.compass-stack {
+  width: 300px;
+  height: 300px;
+}
+
+.compass-canvas {
+  width: 300px;
+  height: 300px;
+}
+
+.center-readout {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 300px;
+  height: 300px;
+}
+
+.deg-text {
+  font-size: 36px;
+  color: #ffffff;
+  text-align: center;
+}
+
+.city-sub {
+  font-size: 16px;
+  color: #9ca3af;
+  text-align: center;
+  margin-top: 2px;
+}
+
+.kaaba-wrap {
+  width: 42px;
+  height: 42px;
+  border-radius: 21px;
+  background-color: #0b1114;
+  border-width: 2px;
+  border-color: #34d3c3;
+  justify-content: center;
+  align-items: center;
+}
+
+.kaaba-img {
+  width: 28px;
+  height: 28px;
+}
+
+.status-text {
+  font-size: 18px;
+  color: #34d3c3;
+  text-align: center;
+}

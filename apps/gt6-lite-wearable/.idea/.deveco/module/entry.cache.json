@@ -1,0 +1,22 @@
+{
+	"CommonInfo":{
+		"current.select.target":"default"
+	},
+	"BuildOptions":{
+		"SELECT_BUILD_TARGET":"default",
+		"BUILD_PATH":{
+			"OUTPUT_METADATA_JSON":"D:\\benyahia-dev\\salaty\\apps\\gt6-lite-wearable\\entry\\build\\default\\intermediates\\hap_metadata\\default\\output_metadata.json",
+			"OUTPUT_PATH":"D:\\benyahia-dev\\salaty\\apps\\gt6-lite-wearable\\entry\\build\\default\\outputs\\default",
+			"RES_PATH":"D:\\benyahia-dev\\salaty\\apps\\gt6-lite-wearable\\entry\\build\\default\\intermediates\\res\\default",
+			"ETS_SUPER_VISUAL_PATH":"D:\\benyahia-dev\\salaty\\apps\\gt6-lite-wearable\\entry\\build\\default\\cache\\default\\default@LegacyCompileArkTS\\jsbundle",
+			"JS_ASSETS_PATH":"D:\\benyahia-dev\\salaty\\apps\\gt6-lite-wearable\\entry\\build\\default\\intermediates\\loader_out\\default",
+			"SOURCE_MAP_DIR":"D:\\benyahia-dev\\salaty\\apps\\gt6-lite-wearable\\entry\\build\\default\\intermediates\\source_map\\default",
+			"INTERMEDIA_PATH":"D:\\benyahia-dev\\salaty\\apps\\gt6-lite-wearable\\entry\\build\\default\\intermediates",
+			"RES_PROFILE_PATH":"D:\\benyahia-dev\\salaty\\apps\\gt6-lite-wearable\\entry\\build\\default\\intermediates\\res\\default\\resources\\base\\profile",
+			"WORKER_LOADER":"D:\\benyahia-dev\\salaty\\apps\\gt6-lite-wearable\\entry\\build\\default\\intermediates\\loader\\default\\loader.json",
+			"MANIFEST_JSON":"D:\\benyahia-dev\\salaty\\apps\\gt6-lite-wearable\\entry\\build\\default\\intermediates\\manifest\\default",
+			"JS_LITE_ASSETS_PATH":"D:\\benyahia-dev\\salaty\\apps\\gt6-lite-wearable\\entry\\build\\default\\intermediates\\loader_out_lite\\default",
+			"JS_SUPER_VISUAL_PATH":"D:\\benyahia-dev\\salaty\\apps\\gt6-lite-wearable\\entry\\build\\default\\cache\\default\\default@LegacyCompileJS\\jsbundle"
+		}
+	}
+}

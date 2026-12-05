@@ -1,0 +1,128 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 466px;
+  height: 466px;
+  padding-top: 28px;
+  padding-bottom: 24px;
+  background-color: #000000;
+}
+
+.header-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 300px;
+  height: 48px;
+  margin-bottom: 8px;
+}
+
+.back-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 22px;
+  background-color: #14181a;
+  justify-content: center;
+  align-items: center;
+}
+
+.header-title {
+  font-size: 26px;
+  color: #ffffff;
+}
+
+.spacer {
+  width: 44px;
+}
+
+.icon-back {
+  width: 24px;
+  height: 24px;
+}
+
+.icon-sm {
+  width: 24px;
+  height: 24px;
+  margin-left: 6px;
+  margin-right: 6px;
+}
+
+.icon-xs {
+  width: 18px;
+  height: 18px;
+  margin-left: 6px;
+  margin-right: 6px;
+}
+
+.prayer-list {
+  width: 376px;
+  height: 356px;
+}
+
+.row-item {
+  width: 376px;
+  height: 76px;
+  margin-bottom: 8px;
+}
+
+.row-card {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 376px;
+  height: 68px;
+  padding-left: 16px;
+  padding-right: 16px;
+  border-radius: 22px;
+  border-width: 2px;
+  border-color: #14181a;
+  background-color: #14181a;
+}
+
+.row-left {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.row-text-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.row-right {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.prayer-label {
+  font-size: 22px;
+  color: #ffffff;
+}
+
+.window-badge {
+  font-size: 15px;
+  color: #9ca3af;
+}
+
+.timer-badge {
+  font-size: 15px;
+  color: #34d3c3;
+  margin-left: 4px;
+  margin-right: 4px;
+}
+
+.prayer-time {
+  font-size: 22px;
+  color: #ffffff;
+}
+
+.list-spacer {
+  width: 376px;
+  height: 48px;
+}

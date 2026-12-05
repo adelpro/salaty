@@ -1,0 +1,27 @@
+<div class="container" onswipe="handleSwipe">
+  <div class="header-row">
+    <div class="back-btn" onclick="cancelAndReturn">
+      <image class="icon-back" src="../../common/icons/caret-left.png"></image>
+    </div>
+    <text class="header-title">{{ title }}</text>
+    <div class="spacer"></div>
+  </div>
+
+  <div class="preview-card">
+    <text class="hijri-preview">{{ previewDate }}</text>
+    <text class="offset-sub">{{ offsetLabel }}</text>
+    <div class="stepper-row">
+      <div class="step-btn" onclick="decreaseDay">
+        <text class="step-btn-text">-1</text>
+      </div>
+      <text class="offset-val">{{ offsetText }}</text>
+      <div class="step-btn" onclick="increaseDay">
+        <text class="step-btn-text">+1</text>
+      </div>
+    </div>
+  </div>
+
+  <div class="confirm-btn" onclick="confirmOffset">
+    <text class="confirm-text">{{ confirmLabel }}</text>
+  </div>
+</div>

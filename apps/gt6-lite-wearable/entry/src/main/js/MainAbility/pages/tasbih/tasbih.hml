@@ -1,0 +1,26 @@
+<div class="container" onswipe="handleSwipe">
+  <div class="header-row">
+    <image class="icon-sm" src="../../common/icons/tasbih.png"></image>
+    <text class="title">{{ title }}</text>
+  </div>
+
+  <div class="center-col">
+    <div class="tap-circle" onclick="increment">
+      <text class="dhikr-text">{{ dhikrText }}</text>
+      <text class="count-text">{{ count }}</text>
+    </div>
+    <div class="cycle-pill" onclick="cycleTarget">
+      <text class="cycle-text">{{ cycleText }}</text>
+    </div>
+  </div>
+
+  <div class="action-row">
+    <div class="pill-btn" onclick="resetCounter">
+      <text class="pill-text">{{ resetLabel }}</text>
+    </div>
+    <div class="pill-btn" onclick="goHome">
+      <image class="icon-xs" src="../../common/icons/caret-left.png"></image>
+      <text class="pill-text-accent">{{ backLabel }}</text>
+    </div>
+  </div>
+</div>

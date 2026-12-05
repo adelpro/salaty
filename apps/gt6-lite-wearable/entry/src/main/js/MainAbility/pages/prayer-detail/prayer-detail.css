@@ -1,0 +1,146 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 466px;
+  height: 466px;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  background-color: #000000;
+}
+
+.header-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 300px;
+  height: 48px;
+  margin-bottom: 14px;
+}
+
+.back-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 22px;
+  background-color: #14181a;
+  justify-content: center;
+  align-items: center;
+}
+
+.header-center {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.icon-back {
+  width: 24px;
+  height: 24px;
+}
+
+.icon-sm {
+  width: 24px;
+  height: 24px;
+  margin-left: 6px;
+  margin-right: 6px;
+}
+
+.icon-md {
+  width: 28px;
+  height: 28px;
+  margin-left: 6px;
+  margin-right: 6px;
+}
+
+.header-title {
+  font-size: 28px;
+  color: #ffffff;
+}
+
+.spacer {
+  width: 44px;
+}
+
+.cards-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 372px;
+}
+
+.card-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 372px;
+  height: 76px;
+  padding-left: 20px;
+  padding-right: 20px;
+  margin-bottom: 12px;
+  border-radius: 24px;
+  background-color: #14181a;
+}
+
+.card-left {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.card-label {
+  font-size: 20px;
+  color: #ffffff;
+}
+
+.card-value {
+  font-size: 20px;
+  color: #34d3c3;
+}
+
+.stepper-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 340px;
+  height: 118px;
+  border-radius: 24px;
+  background-color: #14181a;
+}
+
+.stepper-title {
+  font-size: 18px;
+  color: #9ca3af;
+  margin-bottom: 8px;
+}
+
+.stepper-controls {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 240px;
+}
+
+.step-btn {
+  width: 64px;
+  height: 48px;
+  border-radius: 24px;
+  background-color: #0b2422;
+  border-width: 1px;
+  border-color: #34d3c3;
+  justify-content: center;
+  align-items: center;
+}
+
+.step-btn-text {
+  font-size: 22px;
+  color: #34d3c3;
+}
+
+.step-value {
+  font-size: 28px;
+  color: #ffffff;
+}

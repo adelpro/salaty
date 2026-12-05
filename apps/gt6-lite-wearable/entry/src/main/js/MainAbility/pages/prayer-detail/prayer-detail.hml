@@ -1,0 +1,43 @@
+<div class="container" onswipe="handleSwipe">
+  <div class="header-row">
+    <div class="back-btn" onclick="goBack">
+      <image class="icon-back" src="../../common/icons/caret-left.png"></image>
+    </div>
+    <div class="header-center" style="flex-direction: {{ rowDir }};">
+      <image class="icon-md" src="{{ prayerIcon }}"></image>
+      <text class="header-title">{{ prayerTitle }}</text>
+    </div>
+    <div class="spacer"></div>
+  </div>
+
+  <div class="cards-col">
+    <div class="card-row" style="flex-direction: {{ rowDir }};" onclick="toggleEnabled">
+      <div class="card-left" style="flex-direction: {{ rowDir }};">
+        <image class="icon-sm" src="{{ bellIcon }}"></image>
+        <text class="card-label" style="text-align: {{ textAlign }};">{{ enabledLabel }}</text>
+      </div>
+      <text class="card-value" style="color: {{ enabledColor }};">{{ enabledText }}</text>
+    </div>
+
+    <div class="card-row" style="flex-direction: {{ rowDir }};" onclick="toggleAfterTimer">
+      <div class="card-left" style="flex-direction: {{ rowDir }};">
+        <image class="icon-sm" src="../../common/icons/timer.png"></image>
+        <text class="card-label" style="text-align: {{ textAlign }};">{{ afterTimerLabel }}</text>
+      </div>
+      <text class="card-value" style="color: {{ afterTimerColor }};">{{ afterTimerText }}</text>
+    </div>
+
+    <div class="stepper-card">
+      <text class="stepper-title" style="color: {{ stepperTitleColor }};">{{ durationLabel }}</text>
+      <div class="stepper-controls">
+        <div class="step-btn" style="border-color: {{ stepperBtnBorder }};" onclick="decreaseMinutes">
+          <text class="step-btn-text" style="color: {{ stepperBtnBorder }};">-5</text>
+        </div>
+        <text class="step-value" style="color: {{ stepperValueColor }};" onclick="cyclePresetMinutes">{{ durationText }}</text>
+        <div class="step-btn" style="border-color: {{ stepperBtnBorder }};" onclick="increaseMinutes">
+          <text class="step-btn-text" style="color: {{ stepperBtnBorder }};">+5</text>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

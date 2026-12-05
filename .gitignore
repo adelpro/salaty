@@ -1,0 +1,11 @@
+node_modules/
+packages/core/dist/
+apps/gt6-lite-wearable/.hvigor/
+apps/gt6-lite-wearable/entry/build/
+apps/gt6-lite-wearable/build/
+signing/
+*.p12
+*.csr
+*.cer
+*.p7b
+.DS_Store

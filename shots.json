@@ -1,0 +1,41 @@
+{
+  "app": "Salaty",
+  "template": "noor",
+  "out": "./store-assets/capture-flow",
+  "languages": ["en-US"],
+  "sizes": ["watch-ultra-3"],
+  "slides": [
+    {
+      "templateSlide": 0,
+      "headline": "Prayer Times *Offline*",
+      "subtitle": "Built natively for Huawei Watch AMOLED.",
+      "captures": {
+        "watch": "store-assets/screenshots/01-home.png"
+      }
+    },
+    {
+      "templateSlide": 1,
+      "headline": "Live *Qibla* Compass",
+      "subtitle": "Kaaba bearing dial with ±5° haptics.",
+      "captures": {
+        "watch": "store-assets/screenshots/02-qibla.png"
+      }
+    },
+    {
+      "templateSlide": 4,
+      "headline": "Tasbih & *Tawaf*",
+      "subtitle": "Tactile Dhikr counter with 7 / 33 / 99 targets.",
+      "captures": {
+        "watch": "store-assets/screenshots/05-tasbih.png"
+      }
+    },
+    {
+      "templateSlide": 3,
+      "headline": "Adjustable *Hijri* Date",
+      "subtitle": "Fine-tune ±2 days at month start offline.",
+      "captures": {
+        "watch": "store-assets/screenshots/06-hijri-adjust.png"
+      }
+    }
+  ]
+}
