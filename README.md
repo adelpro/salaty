@@ -1,5 +1,7 @@
 # Salaty (صلاتي)
 
+![Salaty Huawei Watch Banner](./docs/assets/banners/salaty-banner-en.png)
+
 | Home | Qibla Compass | Tasbih / Tawaf | Schedule (AR) |
 | :---: | :---: | :---: | :---: |
 | ![Home](./docs/assets/screenshots/01-home.png) | ![Qibla](./docs/assets/screenshots/02-qibla.png) | ![Tasbih](./docs/assets/screenshots/05-tasbih.png) | ![Schedule](./docs/assets/screenshots/03-schedule-ar.png) |

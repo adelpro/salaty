@@ -1,6 +1,6 @@
 {
   "app": "Salaty",
-  "template": "noor",
+  "template": "mono-swiss",
   "out": "./store-assets/capture-flow",
   "languages": ["ar-SA"],
   "sizes": ["play-feature"],

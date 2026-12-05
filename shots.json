@@ -1,6 +1,6 @@
 {
   "app": "Salaty",
-  "template": "noor",
+  "template": "sage",
   "out": "./store-assets/capture-flow",
   "languages": ["en-US"],
   "sizes": ["watch-ultra-3"],
