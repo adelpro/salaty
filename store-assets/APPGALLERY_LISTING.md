@@ -54,8 +54,8 @@
 
 | Permission / Capability | Declared In | Required? | Purpose & AppGallery Review Justification |
 | :--- | :--- | :--- | :--- |
-| `ohos.permission.LOCATION` | [config.json](file:///d:/benyahia-dev/salaty/apps/gt6-lite-wearable/entry/src/main/config.json) | Optional (user-triggered only) | Used only when the user taps **Refresh GPS** in Settings to compute accurate local prayer times and Qibla bearing. Coordinates are stored strictly locally on the watch (`@system.storage`) and never sent to any server. |
-| `ohos.permission.VIBRATE` | [config.json](file:///d:/benyahia-dev/salaty/apps/gt6-lite-wearable/entry/src/main/config.json) | Optional (toggleable in Settings) | Triggers tactile haptic feedback on Tasbih/Tawaf milestones (`7 / 33 / 99`), Qibla alignment lock-on (`±5°`), and foreground prayer/post-Salat timers. |
+| `ohos.permission.LOCATION` | [config.json](../apps/gt6-lite-wearable/entry/src/main/config.json) | Optional (user-triggered only) | Used only when the user taps **Refresh GPS** in Settings to compute accurate local prayer times and Qibla bearing. Coordinates are stored strictly locally on the watch (`@system.storage`) and never sent to any server. |
+| `ohos.permission.VIBRATE` | [config.json](../apps/gt6-lite-wearable/entry/src/main/config.json) | Optional (toggleable in Settings) | Triggers tactile haptic feedback on Tasbih/Tawaf milestones (`7 / 33 / 99`), Qibla alignment lock-on (`±5°`), and foreground prayer/post-Salat timers. |
 | Compass Sensor (`@system.sensor.subscribeCompass`) | Runtime on Qibla page | No extra manifest permission on Lite Wearable | Reads wrist heading solely while the Qibla screen is visible (`onShow` → `onHide`/`onDestroy`) to rotate the compass dial; unsubscribed immediately on exit. |
 | Local Storage (`@system.storage`) | Runtime | No extra manifest permission | Stores user preferences (city, calculation method, Hijri offset, Tasbih count, language) offline on-device. |
 

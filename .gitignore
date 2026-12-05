@@ -8,4 +8,5 @@ signing/
 *.csr
 *.cer
 *.p7b
+.idea/
 .DS_Store

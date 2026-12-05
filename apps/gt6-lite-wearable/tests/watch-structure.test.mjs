@@ -91,7 +91,6 @@ describe('gt6-lite-wearable structure & synced core', () => {
       path.join(watchRoot, 'entry', 'build-profile.json5'),
       path.join(watchRoot, 'entry', 'oh-package.json5'),
       path.join(watchRoot, 'entry', 'hvigorfile.ts'),
-      path.join(watchRoot, 'PHASE3_SIDELOAD.md'),
       path.join(mainDir, 'resources', 'base', 'element', 'string.json')
     ];
 
