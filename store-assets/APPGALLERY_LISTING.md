@@ -3,7 +3,7 @@
 ## 1. App Identity
 - **App Name (EN):** `Salaty`
 - **App Name (AR):** `صلاتي`
-- **Bundle / Package Name:** `com.adelpro.salaty.watch`
+- **Bundle / Package Name:** `com.adelpro.salaty`
 - **Category:** Utilities / Lifestyle (Tools)
 - **Target Device:** Huawei Watch GT / Lite Wearable (`466×466`)
 

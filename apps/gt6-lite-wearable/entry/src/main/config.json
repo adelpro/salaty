@@ -1,6 +1,6 @@
 {
   "app": {
-    "bundleName": "com.adelpro.salaty.watch",
+    "bundleName": "com.adelpro.salaty",
     "vendor": "adelpro",
     "version": {
       "code": 1000000,
