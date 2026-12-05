@@ -8,7 +8,7 @@
     "icons:build": "node scripts/build-phosphor-icons.mjs",
     "sync:watch": "npm run build:core && node scripts/sync-core-to-watch.mjs",
     "signing:init": "node scripts/generate-signing-key.mjs",
-    "screenshots:build": "capture-flow build --manifest shots.json && capture-flow build --manifest shots.ar.json && capture-flow build --manifest shots.banner.json && capture-flow build --manifest shots.banner.ar.json && capture-flow verify --dir store-assets/capture-flow",
+    "screenshots:build": "capture-flow build --manifest shots.json && capture-flow build --manifest shots.ar.json && capture-flow verify --dir store-assets/capture-flow",
     "typecheck": "tsc --noEmit",
     "test": "npm run sync:watch && node --test packages/core/tests/prayer-engine.test.mjs apps/gt6-lite-wearable/tests/watch-structure.test.mjs"
   },

@@ -1,15 +1,39 @@
 {
   "app": "Salaty",
-  "template": "mono-swiss",
+  "template": "sage",
   "structure": "stores",
   "files": [
     {
-      "path": "Google Play/ar/Feature graphic.png",
-      "width": 1024,
-      "height": 500,
-      "family": "play-feature",
+      "path": "App Store/ar-SA/Apple Watch Ultra 3/01.png",
+      "width": 422,
+      "height": 514,
+      "family": "watch",
       "lang": "ar-SA",
       "slide": 1
+    },
+    {
+      "path": "App Store/ar-SA/Apple Watch Ultra 3/02.png",
+      "width": 422,
+      "height": 514,
+      "family": "watch",
+      "lang": "ar-SA",
+      "slide": 2
+    },
+    {
+      "path": "App Store/ar-SA/Apple Watch Ultra 3/03.png",
+      "width": 422,
+      "height": 514,
+      "family": "watch",
+      "lang": "ar-SA",
+      "slide": 3
+    },
+    {
+      "path": "App Store/ar-SA/Apple Watch Ultra 3/04.png",
+      "width": 422,
+      "height": 514,
+      "family": "watch",
+      "lang": "ar-SA",
+      "slide": 4
     }
   ],
   "warnings": []

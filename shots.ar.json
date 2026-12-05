@@ -7,8 +7,8 @@
   "slides": [
     {
       "templateSlide": 0,
-      "headline": "مواقيت الصلاة *بدون إنترنت*",
-      "subtitle": "مصمم خصيصاً لساعات هواوي.",
+      "headline": "مواقيت الصلاة *دون إنترنت*",
+      "subtitle": "حصرياً لساعات هواوي (HarmonyOS).",
       "captures": {
         "watch": "store-assets/screenshots/01-home.png"
       }

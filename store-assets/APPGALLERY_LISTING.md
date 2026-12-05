@@ -17,15 +17,15 @@
 ---
 
 ## 2. Brief Introduction (≤ 80 chars)
-- **EN:** Offline prayer times, Qibla compass, Hijri date & Tasbih for Huawei Watch.
-- **AR:** أوقات الصلاة، بوصلة القبلة، التاريخ الهجري والتسبيح لساعة هواوي بدون إنترنت.
+- **EN:** Offline prayer times, Qibla, Hijri & Tasbih exclusively for Huawei Watch.
+- **AR:** أوقات الصلاة، القبلة، الهجري والتسبيح حصرياً لساعة هواوي دون إنترنت.
 
 ---
 
 ## 3. Full Description
 
 ### English
-**Salaty** is a fast, minimal, 100% offline prayer times and Qibla companion built natively for Huawei Watch (`466×466` AMOLED). No ads, no tracking, and no account required.
+**Salaty** is a fast, minimal, 100% offline prayer times and Qibla companion built exclusively for Huawei Watch on HarmonyOS (`466×466` AMOLED). No ads, no tracking, and no account required.
 
 **Key Features:**
 - **Accurate Offline Prayer Times:** Astronomical calculation supporting 12 global methods (MWL, Umm al-Qura, Egyptian, ISNA, Karachi, Dubai, Qatar, Kuwait, Turkey, Singapore, Tehran, Moonsighting) plus Shafi & Hanafi Asr madhabs.
@@ -37,10 +37,10 @@
 - **Bilingual EN / العربية:** Full English and right-aligned Arabic support, 12h/24h formats, and pure-black battery-friendly AMOLED UI.
 
 ### العربية
-**صلاتي** هو رفيق خفيف وأنيق لمواقيت الصلاة واتجاه القبلة مصمم خصيصاً لساعات هواوي (`466×466` AMOLED)، يعمل **بدون إنترنت بالكامل**، دون إعلانات أو تتبع.
+**صلاتي** هو رفيق خفيف وأنيق لمواقيت الصلاة واتجاه القبلة مصمم حصرياً لساعات هواوي بنظام HarmonyOS (`466×466` AMOLED)، يعمل **دون إنترنت بالكامل**، دون إعلانات أو تتبع.
 
 **المميزات الرئيسية:**
-- **مواقيت صلاة دقيقة بدون إنترنت:** حساب فلكي يدعم 12 طريقة حساب عالمية (رابطة العالم الإسلامي، أم القرى، الهيئة المصرية، كراتشي، دبي، قطر، الكويت، تركيا، وغيرها) مع دعم مذهبي الشافعي والحنفي للعصر.
+- **مواقيت صلاة دقيقة دون إنترنت:** حساب فلكي يدعم 12 طريقة حساب عالمية (رابطة العالم الإسلامي، أم القرى، الهيئة المصرية، كراتشي، دبي، قطر، الكويت، تركيا، وغيرها) مع دعم مذهبي الشافعي والحنفي للعصر.
 - **تحديد تلقائي للطريقة عبر GPS:** تحديث الموقع بلمسة واحدة يختار تلقائياً طريقة الحساب المعتمدة في بلدك، مع قائمة مدمجة لـ 36 مدينة عالمية وعربية.
 - **بوصلة القبلة بشعار الكعبة:** بوصلة حية توضح اتجاه الكعبة المشرفة بدقة مع اهتزاز لطيف عند المحاذاة (±5°).
 - **تحكم منفصل بكل صلاة ومؤقت بعد الصلاة:** إمكانية تفعيل أو تعطيل كل صلاة، وضبط مؤقت مخصص بعد كل صلاة (1–90 دقيقة) مع تنبيه بالاهتزاز.

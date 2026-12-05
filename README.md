@@ -1,12 +1,12 @@
 # Salaty (صلاتي)
 
-![Salaty Huawei Watch Banner](./docs/assets/banners/salaty-banner-en.png)
+![Salaty Huawei Watch Banner](./docs/assets/banners/salaty-banner-watch.png)
 
 | Home | Qibla Compass | Tasbih / Tawaf | Schedule (AR) |
 | :---: | :---: | :---: | :---: |
 | ![Home](./docs/assets/screenshots/01-home.png) | ![Qibla](./docs/assets/screenshots/02-qibla.png) | ![Tasbih](./docs/assets/screenshots/05-tasbih.png) | ![Schedule](./docs/assets/screenshots/03-schedule-ar.png) |
 
-**Salaty** (`com.adelpro.salaty`) is a fast, minimal, **100% offline** prayer times, Qibla compass, Hijri calendar, and Tasbih/Tawaf app built natively for **Huawei Watch (`466×466` AMOLED)** on HarmonyOS Lite Wearable.
+**Salaty** (`com.adelpro.salaty`) is a fast, minimal, **100% offline** prayer times, Qibla compass, Hijri calendar, and Tasbih/Tawaf app built **exclusively for Huawei Watch (`466×466` AMOLED) on HarmonyOS** Lite Wearable.
 
 - **Showcase Website:** https://adelpro.github.io/salaty/
 - **Privacy Policy:** https://adelpro.github.io/salaty/privacy.html

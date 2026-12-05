@@ -43,19 +43,20 @@
     <section class="hero">
       <div class="container">
         <div class="eyebrow">
-          <span data-lang="en">Huawei Watch GT • 466×466 AMOLED</span>
-          <span data-lang="ar">ساعات هواوي GT • شاشة AMOLED 466×466</span>
+          <span data-lang="en">Exclusively for Huawei Watch (HarmonyOS) • 466×466 AMOLED</span>
+          <span data-lang="ar">حصرياً لساعات هواوي (HarmonyOS) • شاشة AMOLED 466×466</span>
         </div>
         <h1>
           <span data-lang="en">Prayer Times, <span class="accent-teal">Qibla</span> &amp; Tasbih — Offline.</span>
-          <span data-lang="ar">مواقيت الصلاة، <span class="accent-teal">القبلة</span> والتسبيح — بدون إنترنت.</span>
+          <span data-lang="ar">مواقيت الصلاة، <span class="accent-teal">القبلة</span> والتسبيح — دون إنترنت.</span>
         </h1>
         <p class="lead">
-          <span data-lang="en">Salaty is a calm, standalone AMOLED companion crafted natively for Huawei Watch. Zero ads, zero tracking, and zero network requests.</span>
-          <span data-lang="ar">صلاتي رفيق هادئ ومستقل مصمم خصيصاً لساعات هواوي، يعمل بدون إنترنت بالكامل، وبدون إعلانات أو تتبع.</span>
+          <span data-lang="en">Salaty is a calm, standalone AMOLED companion built exclusively for Huawei Watch on HarmonyOS. Zero ads, zero tracking, and zero network requests.</span>
+          <span data-lang="ar">صلاتي رفيق هادئ ومستقل مصمم حصرياً لساعات هواوي بنظام HarmonyOS، يعمل دون إنترنت بالكامل، ودون إعلانات أو تتبع.</span>
         </p>
         <div class="badges">
-          <span class="badge"><span data-lang="en">100% Offline</span><span data-lang="ar">يعمل 100% بدون إنترنت</span></span>
+          <span class="badge"><span data-lang="en">100% Offline</span><span data-lang="ar">يعمل 100% دون إنترنت</span></span>
+          <span class="badge"><span data-lang="en">HarmonyOS Watch Only</span><span data-lang="ar">ساعات هواوي HarmonyOS</span></span>
           <span class="badge"><span data-lang="en">12 Calculation Methods</span><span data-lang="ar">12 طريقة حساب</span></span>
           <span class="badge"><span data-lang="en">36 Cities + GPS</span><span data-lang="ar">36 مدينة + GPS</span></span>
           <span class="badge"><span data-lang="en">EN / العربية</span><span data-lang="ar">ثنائي اللغة</span></span>
@@ -71,7 +72,7 @@
           </a>
         </div>
         <div class="banner-frame">
-          <img id="heroBanner" src="./assets/banners/salaty-banner-en.png" alt="Salaty Huawei Watch banner generated with capture-flow">
+          <img id="heroBanner" src="./assets/banners/salaty-banner-watch.png" alt="Salaty Huawei Watch showcase triptych">
         </div>
       </div>
     </section>
@@ -250,7 +251,7 @@
             </h3>
             <p>
               <span data-lang="en">One-tap GPS refresh selects your region's calculation method automatically, or pick from 36 offline cities indoors.</span>
-              <span data-lang="ar">تحديث الموقع يختار طريقة الحساب المعتمدة في بلدك تلقائياً، أو اختر من 36 مدينة بدون إنترنت.</span>
+              <span data-lang="ar">تحديث الموقع يختار طريقة الحساب المعتمدة في بلدك تلقائياً، أو اختر من 36 مدينة دون إنترنت.</span>
             </p>
           </article>
           <article class="card">
@@ -306,7 +307,7 @@
         <div class="privacy-box">
           <h2>
             <span data-lang="en">Offline First &amp; Transparent Permissions</span>
-            <span data-lang="ar">العمل بدون إنترنت وشفافية الأذونات</span>
+            <span data-lang="ar">العمل دون إنترنت وشفافية الأذونات</span>
           </h2>
           <p style="color: var(--muted); margin: 0.3rem 0 0;">
             <span data-lang="en">Salaty declares zero network permissions and never transmits data off your watch. Read the full <a href="./privacy.html">Privacy Policy</a>.</span>
@@ -360,14 +361,12 @@
   <script>
     (function () {
       var btn = document.getElementById('langToggle');
-      var heroBanner = document.getElementById('heroBanner');
       var shots = document.querySelectorAll('[data-shot-index]');
       function applyLang(lang) {
         var isAr = lang === 'ar';
         document.documentElement.lang = isAr ? 'ar' : 'en';
         document.documentElement.dir = isAr ? 'rtl' : 'ltr';
         btn.textContent = isAr ? 'English' : 'العربية';
-        heroBanner.src = isAr ? './assets/banners/salaty-banner-ar.png' : './assets/banners/salaty-banner-en.png';
         shots.forEach(function (img) {
           var idx = img.getAttribute('data-shot-index');
           img.src = './assets/showcase/' + (isAr ? 'ar' : 'en') + '-' + idx + '.png';
